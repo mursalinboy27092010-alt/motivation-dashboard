@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Focus Mode</title>
+<style>
+    body{
+        margin:0;
+        padding:0;
+        background: radial-gradient(circle at center, #111, #000);
+        color:white;
+        font-family: Arial, sans-serif;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        text-align:center;
+    }
+
+    .box{
+        max-width:800px;
+        padding:40px;
+        border:2px solid #ff2e2e;
+        border-radius:15px;
+        box-shadow:0 0 25px #ff2e2e;
+        animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow{
+        from { box-shadow:0 0 10px #ff2e2e; }
+        to { box-shadow:0 0 30px #ff2e2e; }
+    }
+
+    h1{
+        color:#ff2e2e;
+        font-size:26px;
+        line-height:1.7;
+    }
+
+    .quote{
+        margin-top:20px;
+        color:#ff6666;
+        font-size:16px;
+    }
+
+    .footer{
+        margin-top:25px;
+        color:#aaa;
+        font-size:13px;
+    }
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h1>
+        Itna jaldi har man liya beta…<br><br>
+
+        yaad rakh — sapna easy na, effort lagega.<br><br>
+
+        maa-baap er sacrifice bhulbi na.<br><br>
+
+        pressure = growth.<br>
+        comfort = failure.<br><br>
+
+        u still have time… use it wisely.
+    </h1>
+
+    <div class="quote">
+        "Discipline builds what motivation starts"
+    </div>
+
+    <div class="footer">
+        focus dashboard active
+    </div>
+</div>
+
+</body>
+</html>
